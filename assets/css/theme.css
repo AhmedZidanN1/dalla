@@ -1,3 +1,3 @@
 :root{--bg:#0c0a09;--bg2:#151110;--fg:#faf3ef;--card:#171210;--line:rgba(255,255,255,.10);--muted:#c5b3ab;--accent:#c2410c;--accent2:#ff8a5c;--glow:#c2410c24;--glow2:#c2410c3d;--radius:18px;--font:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;--font-head:"Changa","Cairo",system-ui,Tahoma,sans-serif}
 body{font-family:var(--font);line-height:1.85}
-h1,h2,h3,h4,.brand,.sec-h,.hero h1{font-family:var(--font-head);letter-spacing:0}
+h1,h2,h3,h4,.sec-h,.hero h1{font-family:var(--font-head);letter-spacing:0}
