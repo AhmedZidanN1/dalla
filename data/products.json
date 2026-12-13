@@ -1,25 +1,6 @@
 {
  "products": [
   {
-   "name": "طقم أكواب وملاعق قياس ستانلس 5 قطع",
-   "cat": "kitchen",
-   "sub": "أدوات مطبخ",
-   "price_egp": 1170,
-   "price_usd": 21.56,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/steel-measuring-cup-spoon-set-5.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "طقم أكواب وملاعق قياس ستانلس 5 قطع — من اختيارنا في دَلّة. الصور من المنتج نفسه، والسعر بالجنيه المصري، وبنأكد معاك التفاصيل والتوفر والشحن قبل تنفيذ الطلب.",
-   "mode": "hybrid",
-   "alt": "طقم أكواب وملاعق قياس ستانلس 5 قطع — أدوات مطبخ من متجر dalla",
-   "slug": "steel-measuring-cup-spoon-set-5"
-  },
-  {
    "name": "طقم ملاعق خشبية للطبخ",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
@@ -56,25 +37,6 @@
    "mode": "hybrid",
    "alt": "مصفاة وعاء بمشبك قابل للتعديل — أدوات مطبخ من متجر dalla",
    "slug": "clip-on-pot-strainer"
-  },
-  {
-   "name": "قالب سيليكون لتزيين الكيك والفندان",
-   "cat": "kitchen",
-   "sub": "أدوات مطبخ بتوفّر وقتك",
-   "price_egp": 395,
-   "price_usd": 7.28,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/fondant-cake-silicone-mold.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "قالب سيليكون لتزيين الكيك والفندان — ضمن أدوات مطبخ بتوفّر وقتك. الطلب علينا على واتساب أو بالتليفون، وبنأكد كل التفاصيل قبل التنفيذ.",
-   "mode": "hybrid",
-   "slug": "fondant-cake-silicone-mold",
-   "alt": "قالب سيليكون لتزيين الكيك والفندان — أدوات مطبخ بتوفّر وقتك من متجر dalla"
   },
   {
    "name": "طقم أدوات سيليكون بمقبض ستانلس",
