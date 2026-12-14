@@ -10,7 +10,7 @@
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var C = window.STORE || {};
   var SLUG = C.slug || '';
-  var DECON_SLUG = "beige-ceramic-dinner-set-24-48";
+  var DECON_SLUG = "multi-blade-kitchen-scissors";
   var DATA = null;
 
   var PALETTES = {
