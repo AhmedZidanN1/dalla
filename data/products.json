@@ -232,7 +232,7 @@
    "name": "برطمانين زجاج بأغطية خشب ومعلقة",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 520,
+   "price_egp": 1840,
    "price_usd": 9.58,
    "was_egp": 0,
    "discount": 0,
@@ -245,13 +245,17 @@
    "desc": "برطمانين زجاج بأغطية خشب ومعاهم معلقة خشب، للتخزين الجاف زي التوابل والحبوب والمكسرات.",
    "mode": "hybrid",
    "alt": "برطمانين زجاج بأغطية خشب ومعلقة — أدوات مطبخ من متجر dalla",
-   "slug": "glass-storage-jars-2pcs-wood-lid"
+   "slug": "glass-storage-jars-2pcs-wood-lid",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256812540152405",
+   "supplier_cost_egp": 1225
   },
   {
    "name": "حاملة ملاعق سيليكون مقاومة للحرارة",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 205,
+   "price_egp": 210,
    "price_usd": 3.78,
    "was_egp": 0,
    "discount": 0,
@@ -264,13 +268,17 @@
    "desc": "حاملة ملاعق سيليكون مقاومة للحرارة، بتتثبت على الرخام وتوفّر مكان جنب البوتاجاز.",
    "mode": "hybrid",
    "alt": "حاملة ملاعق سيليكون مقاومة للحرارة — أدوات مطبخ من متجر dalla",
-   "slug": "silicone-spoon-rest-holder"
+   "slug": "silicone-spoon-rest-holder",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256807958641522",
+   "supplier_cost_egp": 60
   },
   {
    "name": "ميزان مطبخ ديجيتال",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 2270,
+   "price_egp": 1700,
    "price_usd": 41.84,
    "was_egp": 0,
    "discount": 0,
@@ -283,13 +291,17 @@
    "desc": "ميزان ديجيتال بشاشة واضحة، بيوزن لحد ١٠ كجم، للمطبخ والحلويات.",
    "mode": "hybrid",
    "slug": "digital-kitchen-scale",
-   "alt": "ميزان مطبخ ديجيتال — أدوات مطبخ من متجر dalla"
+   "alt": "ميزان مطبخ ديجيتال — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005006294329172",
+   "supplier_cost_egp": 1135
   },
   {
    "name": "علبة حفظ استانلس بمقاس كبير",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 1106,
+   "price_egp": 825,
    "price_usd": 20.38,
    "was_egp": 0,
    "discount": 0,
@@ -302,13 +314,17 @@
    "desc": "علبة استانلس بغطاء محكم، للحفظ في التلاجة أو أخذ الأكل معاك.",
    "mode": "hybrid",
    "slug": "stainless-food-container",
-   "alt": "علبة حفظ استانلس بمقاس كبير — أدوات مطبخ من متجر dalla"
+   "alt": "علبة حفظ استانلس بمقاس كبير — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005009466336895",
+   "supplier_cost_egp": 550
   },
   {
    "name": "مضرب بيض سلك",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 222,
+   "price_egp": 260,
    "price_usd": 4.09,
    "was_egp": 0,
    "discount": 0,
@@ -321,13 +337,17 @@
    "desc": "مضرب سلك من الاستانلس، للبيض والكريمة والعجين السايل.",
    "mode": "hybrid",
    "slug": "wire-egg-whisk",
-   "alt": "مضرب بيض سلك — أدوات مطبخ من متجر dalla"
+   "alt": "مضرب بيض سلك — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005008500538865",
+   "supplier_cost_egp": 110
   },
   {
    "name": "مصفاة استانلس بمقبض",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 1972,
+   "price_egp": 1470,
    "price_usd": 36.35,
    "was_egp": 0,
    "discount": 0,
@@ -340,13 +360,17 @@
    "desc": "مصفاة استانلس بمقبض، لتصفية المكرونة والخضار وغسل الفاكهة.",
    "mode": "hybrid",
    "slug": "stainless-strainer-bowl",
-   "alt": "مصفاة استانلس بمقبض — أدوات مطبخ من متجر dalla"
+   "alt": "مصفاة استانلس بمقبض — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005009244313819",
+   "supplier_cost_egp": 980
   },
   {
    "name": "قطاعة جبن بشريحة قابلة للتعديل",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 306,
+   "price_egp": 300,
    "price_usd": 5.64,
    "was_egp": 0,
    "discount": 0,
@@ -359,13 +383,17 @@
    "desc": "قطاعة جبن استانلس بسماكات مختلفة، بتقطّع شرايح متساوية.",
    "mode": "hybrid",
    "slug": "cheese-slicer-adjustable",
-   "alt": "قطاعة جبن بشريحة قابلة للتعديل — أدوات مطبخ من متجر dalla"
+   "alt": "قطاعة جبن بشريحة قابلة للتعديل — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005008248068534",
+   "supplier_cost_egp": 150
   },
   {
    "name": "طقم أدوات مطبخ استانلس ٦ حبة",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 1828,
+   "price_egp": 1365,
    "price_usd": 33.69,
    "was_egp": 0,
    "discount": 0,
@@ -378,13 +406,17 @@
    "desc": "طقم ٦ أدوات استانلس: مغرفة، كبشة، مصفاة، وملاعق تقديم.",
    "mode": "hybrid",
    "slug": "steel-utensil-set-6",
-   "alt": "طقم أدوات مطبخ استانلس ٦ حبة — أدوات مطبخ من متجر dalla"
+   "alt": "طقم أدوات مطبخ استانلس ٦ حبة — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005006718361160",
+   "supplier_cost_egp": 910
   },
   {
    "name": "طقم ملاعق تقديم ذهبي",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 408,
+   "price_egp": 350,
    "price_usd": 7.52,
    "was_egp": 0,
    "discount": 0,
@@ -397,13 +429,17 @@
    "desc": "ملعقتين تقديم بلون ذهبي، للسلطات والحلويات.",
    "mode": "hybrid",
    "slug": "gold-serving-spoons",
-   "alt": "طقم ملاعق تقديم ذهبي — أدوات مطبخ من متجر dalla"
+   "alt": "طقم ملاعق تقديم ذهبي — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005006241153647",
+   "supplier_cost_egp": 200
   },
   {
    "name": "طقم مغارف استانلس ٤ حبة",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 906,
+   "price_egp": 675,
    "price_usd": 16.7,
    "was_egp": 0,
    "discount": 0,
@@ -416,13 +452,17 @@
    "desc": "٤ مغارف بأحجام مختلفة، للشوربة والصواني.",
    "mode": "hybrid",
    "slug": "steel-ladle-set-4",
-   "alt": "طقم مغارف استانلس ٤ حبة — أدوات مطبخ من متجر dalla"
+   "alt": "طقم مغارف استانلس ٤ حبة — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005012382720498",
+   "supplier_cost_egp": 450
   },
   {
    "name": "برطمان زجاج بشكل شجرة",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 756,
+   "price_egp": 560,
    "price_usd": 13.93,
    "was_egp": 0,
    "discount": 0,
@@ -435,7 +475,11 @@
    "desc": "برطمان زجاج بتصميم شجرة، للحلويات أو الديكور.",
    "mode": "hybrid",
    "slug": "glass-tree-jar",
-   "alt": "برطمان زجاج بشكل شجرة — أدوات مطبخ من متجر dalla"
+   "alt": "برطمان زجاج بشكل شجرة — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005013316539895",
+   "supplier_cost_egp": 375
   },
   {
    "name": "فوطة مطبخ قطن ٦ حبة",
@@ -460,7 +504,7 @@
    "name": "غلاية شاي ستانلس",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 1180,
+   "price_egp": 880,
    "price_usd": 21.75,
    "was_egp": 0,
    "discount": 0,
@@ -473,13 +517,17 @@
    "desc": "غلاية شاي ستانلس ستيل بمصفاة داخلية، تعمل على الغاز والكهرباء",
    "mode": "hybrid",
    "slug": "steel-tea-kettle-infuser",
-   "alt": "غلاية شاي ستانلس — أدوات مطبخ من متجر dalla"
+   "alt": "غلاية شاي ستانلس — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005009525542229",
+   "supplier_cost_egp": 585
   },
   {
    "name": "إبريق قهوة تركي",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 3132,
+   "price_egp": 2330,
    "price_usd": 57.73,
    "was_egp": 0,
    "discount": 0,
@@ -492,13 +540,17 @@
    "desc": "إبريق قهوة تركي ستانلس ستيل بمقبض طويل، ١ لتر",
    "mode": "hybrid",
    "slug": "turkish-coffee-pot-steel",
-   "alt": "إبريق قهوة تركي — أدوات مطبخ من متجر dalla"
+   "alt": "إبريق قهوة تركي — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005013582397024",
+   "supplier_cost_egp": 1555
   },
   {
    "name": "طقم شاي للسفر",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 1208,
+   "price_egp": 900,
    "price_usd": 22.26,
    "was_egp": 0,
    "discount": 0,
@@ -511,13 +563,17 @@
    "desc": "طقم إبريق وفنجان بجيب قماشي، مناسب للشاي في أي مكان",
    "mode": "hybrid",
    "slug": "tea-set-travel-pouch",
-   "alt": "طقم شاي للسفر — أدوات مطبخ من متجر dalla"
+   "alt": "طقم شاي للسفر — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005012704269634",
+   "supplier_cost_egp": 600
   },
   {
    "name": "ميزان شنط رقمي",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 436,
+   "price_egp": 355,
    "price_usd": 8.04,
    "was_egp": 0,
    "discount": 0,
@@ -530,13 +586,17 @@
    "desc": "ميزان رقمي للشنط حتى ٥٠ كجم بشاشة LCD",
    "mode": "hybrid",
    "slug": "luggage-scale-digital",
-   "alt": "ميزان شنط رقمي — أدوات مطبخ من متجر dalla"
+   "alt": "ميزان شنط رقمي — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "1005012493839215",
+   "supplier_cost_egp": 205
   },
   {
    "name": "لوح تقطيع خيزران كبير",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 1582,
+   "price_egp": 1940,
    "price_usd": 29.16,
    "was_egp": 0,
    "discount": 0,
@@ -549,13 +609,17 @@
    "desc": "لوح تقطيع من الخيزران بمقاس كبير وحواف مانعة للسيلان",
    "mode": "hybrid",
    "slug": "bamboo-cutting-board-large",
-   "alt": "لوح تقطيع خيزران كبير — أدوات مطبخ من متجر dalla"
+   "alt": "لوح تقطيع خيزران كبير — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813073083609",
+   "supplier_cost_egp": 1295
   },
   {
    "name": "لوح تقطيع خيزران قابل للقلب",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 2486,
+   "price_egp": 3340,
    "price_usd": 45.82,
    "was_egp": 0,
    "discount": 0,
@@ -568,13 +632,17 @@
    "desc": "لوح تقطيع خيزران بوجهين مع فتحة للتعليق",
    "mode": "hybrid",
    "slug": "bamboo-cutting-board-reversible",
-   "alt": "لوح تقطيع خيزران قابل للقلب — أدوات مطبخ من متجر dalla"
+   "alt": "لوح تقطيع خيزران قابل للقلب — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813207865497",
+   "supplier_cost_egp": 2225
   },
   {
    "name": "طبق سراميك أزرق",
    "cat": "kitchen",
    "sub": "أدوات سفرة",
-   "price_egp": 796,
+   "price_egp": 1320,
    "price_usd": 14.67,
    "was_egp": 0,
    "discount": 0,
@@ -587,13 +655,17 @@
    "desc": "طبق تقديم سراميك بلون أزرق مطفي",
    "mode": "hybrid",
    "slug": "ceramic-plate-blue",
-   "alt": "طبق سراميك أزرق — أدوات سفرة من متجر dalla"
+   "alt": "طبق سراميك أزرق — أدوات سفرة من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256812617689695",
+   "supplier_cost_egp": 880
   },
   {
    "name": "صينية تقديم خشبية بقاعدة",
    "cat": "kitchen",
    "sub": "أدوات سفرة",
-   "price_egp": 1708,
+   "price_egp": 1360,
    "price_usd": 31.48,
    "was_egp": 0,
    "discount": 0,
@@ -606,13 +678,17 @@
    "desc": "صينية تقديم خشبية بقاعدة مرتفعة ومقبض",
    "mode": "hybrid",
    "slug": "wooden-pedestal-tray",
-   "alt": "صينية تقديم خشبية بقاعدة — أدوات سفرة من متجر dalla"
+   "alt": "صينية تقديم خشبية بقاعدة — أدوات سفرة من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813405164817",
+   "supplier_cost_egp": 905
   },
   {
    "name": "غطاء حلّة ستانلس",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 304,
+   "price_egp": 1335,
    "price_usd": 5.6,
    "was_egp": 0,
    "discount": 0,
@@ -625,13 +701,17 @@
    "desc": "غطاء ستانلس ستيل بمقبض عازل، يناسب أغلب الحلل والمقالي",
    "mode": "hybrid",
    "slug": "steel-pot-lid",
-   "alt": "غطاء حلّة ستانلس — أدوات مطبخ من متجر dalla"
+   "alt": "غطاء حلّة ستانلس — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256811787851516",
+   "supplier_cost_egp": 890
   },
   {
    "name": "طقم أطباق باستا",
    "cat": "kitchen",
    "sub": "أطباق",
-   "price_egp": 2560,
+   "price_egp": 2640,
    "price_usd": 47.18,
    "was_egp": 0,
    "discount": 0,
@@ -644,13 +724,17 @@
    "desc": "طقم ٦ أطباق باستا من البورسلين الأبيض، مقاس ٢٠ سم",
    "mode": "hybrid",
    "slug": "pasta-bowl-set",
-   "alt": "طقم أطباق باستا — أطباق من متجر dalla"
+   "alt": "طقم أطباق باستا — أطباق من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813077633382",
+   "supplier_cost_egp": 1760
   },
   {
    "name": "طقم أدوات مطبخ خشب تيك ١٠ منتج",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 2470,
+   "price_egp": 1950,
    "price_usd": 45.52,
    "was_egp": 0,
    "discount": 0,
@@ -663,13 +747,17 @@
    "desc": "طقم ١٠ أدوات مطبخ من خشب التيك الطبيعي: ملاعق ومضارب ومخفق، مش بيجرح الطناجر غير اللاصقة.",
    "mode": "hybrid",
    "slug": "teak-utensil-set-10",
-   "alt": "طقم أدوات مطبخ خشب تيك ١٠ منتج — أدوات مطبخ من متجر dalla"
+   "alt": "طقم أدوات مطبخ خشب تيك ١٠ منتج — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256809126324603",
+   "supplier_cost_egp": 1300
   },
   {
    "name": "طقم علب تخزين زجاج ٨ منتج",
    "cat": "kitchen",
    "sub": "أدوات مطبخ",
-   "price_egp": 2522,
+   "price_egp": 2800,
    "price_usd": 46.48,
    "was_egp": 0,
    "discount": 0,
@@ -682,16 +770,11 @@
    "desc": "طقم ٨ علب تخزين زجاج بأغطية محكمة، تنفع للسخان والفريزر وغسالة الأطباق.",
    "mode": "hybrid",
    "slug": "glass-food-containers-8",
-   "alt": "طقم علب تخزين زجاج ٨ منتج — أدوات مطبخ من متجر dalla"
+   "alt": "طقم علب تخزين زجاج ٨ منتج — أدوات مطبخ من متجر dalla",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813029826146",
+   "supplier_cost_egp": 1865
   }
- ],
- "hero": [
-  "usb-mug-warmer-3-speed",
-  "ceramic-spoon-rest-leaf",
-  "digital-kitchen-scale-01-500g"
- ],
- "meta": {
-  "usd_egp": 54.2565,
-  "generated": "2026-12-12"
- }
+ ]
 }
